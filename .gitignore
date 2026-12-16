@@ -1,0 +1,6 @@
+node_modules/
+.npm/
+coverage/
+reports/
+npm-debug.log*
+.env

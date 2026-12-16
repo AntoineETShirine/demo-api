@@ -1,0 +1,10 @@
+services:
+  api:
+    build: .
+    image: demo-api:local
+    container_name: demo-api-local
+    ports:
+      - "3000:3000"
+    environment:
+      APP_VERSION: local
+    restart: unless-stopped

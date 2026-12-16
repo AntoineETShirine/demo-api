@@ -1,0 +1,29 @@
+# Dépendances locales (réinstallées par npm ci dans l'image)
+node_modules
+.npm
+
+# Journaux npm
+npm-debug.log*
+*.log
+
+# Historique Git
+.git
+.gitignore
+
+# Tests et rapports
+test
+coverage
+reports
+
+# Pipeline et fichiers de build/orchestration
+Jenkinsfile
+Dockerfile
+.dockerignore
+compose.yaml
+
+# Fichiers sensibles et divers
+.env
+.env.*
+*.md
+.vscode
+.idea
