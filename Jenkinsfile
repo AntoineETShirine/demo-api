@@ -11,7 +11,7 @@ pipeline {
 
     environment {
         REGISTRY   = 'docker.io'
-        IMAGE_NAME = 'TON_USER_DOCKERHUB/demo-api'   // <-- remplacer par <votre_user_dockerhub>/demo-api
+        IMAGE_NAME = 'antoineetshirine/demo-api'
         // IMAGE_TAG = <numéro de build>-<7 premiers caractères du commit>, calculé au stage Checkout
     }
 
